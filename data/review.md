@@ -1,16 +1,16 @@
 # Review list
 
-Generated 2026-12-08T03:16:55Z. Items here need a person to look at them.
+Generated 2026-12-09T03:34:54Z. Items here need a person to look at them.
 
 - **apollo**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **audacity**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **btcrecover**: Repository is a fork. Confirm it is the official one.
 - **bulk-extractor**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **can-utils**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
-- **ddrescue**: Website did not respond (may be temporary): https://www.gnu.org/software/ddrescue/
 - **dji-log-parser**: Repository moved from lvauvillier/dji-log-parser to lvauvillier/dji-log-toolkit. Download buttons are off until tools.json is updated by a person.
 - **ffmpeg**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **hashdeep**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
+- **hayabusa**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **john**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **kismet**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **mempool**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
