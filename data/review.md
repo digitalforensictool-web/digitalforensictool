@@ -1,13 +1,13 @@
 # Review list
 
-Generated 2026-12-14T03:55:36Z. Items here need a person to look at them.
+Generated 2026-12-15T03:54:08Z. Items here need a person to look at them.
 
 - **apollo**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **audacity**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **btcrecover**: Repository is a fork. Confirm it is the official one.
 - **bulk-extractor**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **can-utils**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
-- **ddrescue**: Website did not respond (may be temporary): https://www.gnu.org/software/ddrescue/
+- **digital-corpora**: Website did not respond (may be temporary): https://digitalcorpora.org/
 - **dji-log-parser**: Repository moved from lvauvillier/dji-log-parser to dronerefly/dji-log-parser. Download buttons are off until tools.json is updated by a person.
 - **ffmpeg**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **hashdeep**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
