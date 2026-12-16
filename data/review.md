@@ -1,6 +1,6 @@
 # Review list
 
-Generated 2026-12-15T03:54:08Z. Items here need a person to look at them.
+Generated 2026-12-16T02:55:29Z. Items here need a person to look at them.
 
 - **apollo**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **audacity**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
@@ -19,6 +19,7 @@ Generated 2026-12-15T03:54:08Z. Items here need a person to look at them.
 - **osquery**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **shredos**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **tcpdump**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
+- **wayback-machine**: Website did not respond (may be temporary): https://web.archive.org/
 - **x64dbg**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **zeek**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
 - **zircolite**: GitHub does not report a recognised licence. Confirm the licence by hand and add a "licence" field in tools.json.
